@@ -1,0 +1,29 @@
+﻿Record_ID,Citation,JBI_1_Sample,JBI_2_Context,JBI_3_Construct_Dim,JBI_4_Framework,JBI_5_Bias_Identified,JBI_6_Content_Validity,JBI_7_Psychometrics,JBI_8_Appropriate_Stats,Total_Yes,Percent_Yes,Quality_Tier
+SLR-0001,de la Flor-Bancalero & Guillen-Gamez (2026),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0004,Tunca & Kolburan Gecer (2026),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0007,Savarimuthu (2026),Yes,Yes,Yes,Unclear,Yes,Yes,Yes,Yes,7,87.5,High
+SLR-0010,Wang et al. (2026),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0014,"Yu, Song, & Geng (2026)",Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0021,"Jelic, Stojkovic, & Veselinovic (2026)",Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0022,Wu et al. (2026),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0027,"Abd. Ghafar, Razali, & Mohd Ayub (2026)",Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0028,Korukluoglu & Celikoz (2026),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0035,Kaya & Meylani (2026),Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0045,Yotha (2025),Yes,Yes,Yes,Unclear,Unclear,Yes,Yes,Yes,6,75.0,High
+SLR-0050,Liu et al. (2025),Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0051,Wang et al. (2025),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0053,"Arik Gungor, Metin, & Saracoglu (2025)",Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0054,Son & Ha (2025),Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0066,Sapriya et al. (2025),Yes,Yes,Unclear,Unclear,No,Yes,Yes,Yes,5,62.5,Moderate
+SLR-0067,Alom & Ramalingappa (2025),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0070,"Aydin, Yildirim, & Kus (2024)",Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0072,Avinc & Dogan (2024),Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0075,"Gao, Li, & Zheng (2024)",Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0077,Rozali et al. (2024),Yes,Yes,Yes,Yes,Unclear,Unclear,Yes,Yes,6,75.0,High
+SLR-0078,Wu (2024),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0081,Gumus & Kukul (2023),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0084,Cebi & Reisoglu (2023),Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0086,"Gutierrez-Santiuste, Garcia-Lira, & Montes (2023)",Yes,Yes,Yes,Yes,Unclear,Yes,Yes,Yes,7,87.5,High
+SLR-0090,Bartolome & Garaizar (2022),Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
+SLR-0092,Wild & Schulze Heuling (2021),Yes,Yes,Yes,Yes,Yes,Unclear,Yes,Yes,7,87.5,High
+SLR-0097,"Katz, Rijmen, & Attali (2018)",Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,8,100.0,High
